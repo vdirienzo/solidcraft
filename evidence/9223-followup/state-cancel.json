@@ -1,0 +1,185 @@
+{
+ "mode": "cancel",
+ "before": {
+  "tag": "before the editor opens",
+  "dialog": null,
+  "status": null,
+  "params": [],
+  "marker": 3,
+  "undo": 4,
+  "redo": 0,
+  "hidden_bodies": null,
+  "timeline": [
+   {
+    "error": null,
+    "id": 1,
+    "ms": 6.178943,
+    "name": "Box1",
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "BoxFeature",
+    "warning": null
+   },
+   {
+    "error": null,
+    "id": 2,
+    "ms": 0.342009,
+    "name": "Sketch1",
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "Sketch",
+    "warning": null
+   },
+   {
+    "error": null,
+    "id": 3,
+    "ms": 6.714953,
+    "name": "Boss",
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "ExtrudeFeature",
+    "warning": null
+   }
+  ],
+  "volume": 6024.0,
+  "messages": []
+ },
+ "after_typing": {
+  "tag": "the editor with the parameter",
+  "dialog": {
+   "command": "solid.extrude",
+   "commands": [
+    {
+     "command": "timeline.redefine",
+     "params": {
+      "command": "solid.extrude",
+      "feature": 3,
+      "params": {
+       "body_name": "Body1",
+       "convention": "total_distance",
+       "direction": "positive",
+       "distance": "len",
+       "exact_regions": true,
+       "operation": "new",
+       "profiles": "all",
+       "sketch": 2
+      }
+     }
+    }
+   ],
+   "editing": 3,
+   "error": null,
+   "inputs": [
+    {
+     "active": true,
+     "items": [
+      {
+       "index": 0,
+       "sketch": 2,
+       "type": "profile"
+      }
+     ],
+     "label": "Profiles"
+    }
+   ],
+   "title": "EXTRUDE",
+   "waiting": null
+  },
+  "status": null,
+  "params": [
+   [
+    "len",
+    "20 mm",
+    20.0
+   ]
+  ],
+  "marker": 2,
+  "undo": 5,
+  "redo": 0,
+  "hidden_bodies": null,
+  "timeline": [
+   {
+    "error": null,
+    "id": 1,
+    "ms": 6.178943,
+    "name": "Box1",
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "BoxFeature",
+    "warning": null
+   },
+   {
+    "error": null,
+    "id": 2,
+    "ms": 0.342009,
+    "name": "Sketch1",
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "Sketch",
+    "warning": null
+   },
+   {
+    "error": null,
+    "id": 3,
+    "ms": 0.0,
+    "name": "Boss",
+    "rolled_back": true,
+    "suppressed": false,
+    "type": "ExtrudeFeature",
+    "warning": null
+   }
+  ],
+  "volume": 24.0,
+  "messages": []
+ },
+ "after_cancel": {
+  "tag": "after Cancel",
+  "dialog": null,
+  "status": null,
+  "params": [
+   [
+    "len",
+    "20 mm",
+    20.0
+   ]
+  ],
+  "marker": 3,
+  "undo": 5,
+  "redo": 0,
+  "hidden_bodies": null,
+  "timeline": [
+   {
+    "error": null,
+    "id": 1,
+    "ms": 6.178943,
+    "name": "Box1",
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "BoxFeature",
+    "warning": null
+   },
+   {
+    "error": null,
+    "id": 2,
+    "ms": 0.342009,
+    "name": "Sketch1",
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "Sketch",
+    "warning": null
+   },
+   {
+    "error": null,
+    "id": 3,
+    "ms": 6.714953,
+    "name": "Boss",
+    "rolled_back": false,
+    "suppressed": false,
+    "type": "ExtrudeFeature",
+    "warning": null
+   }
+  ],
+  "volume": 6024.0,
+  "messages": []
+ }
+}
