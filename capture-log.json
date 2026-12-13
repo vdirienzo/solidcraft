@@ -1,0 +1,272 @@
+[
+ {
+  "tag": "notice:ok",
+  "x": 1245.28125,
+  "y": 576.0,
+  "ok": true
+ },
+ {
+  "tag": "notice",
+  "handles": [
+   {
+    "name": "dialog:button::OK",
+    "x": 1245.28125,
+    "y": 576.0
+   }
+  ]
+ },
+ {
+  "tag": "bbox:before",
+  "got": [
+   [
+    130.0,
+    40.0,
+    50.0
+   ],
+   [
+    150.0,
+    60.0,
+    70.0
+   ]
+  ],
+  "want": [
+   [
+    130,
+    40,
+    50
+   ],
+   [
+    150,
+    60,
+    70
+   ]
+  ],
+  "ok": true
+ },
+ {
+  "tag": "shot",
+  "name": "14939-00-before.png",
+  "ok": true
+ },
+ {
+  "tag": "world:plate top",
+  "x": 640.0,
+  "y": 366.0602111816406,
+  "ok": true
+ },
+ {
+  "tag": "world:block bottom",
+  "x": 640.0,
+  "y": 358.7816467285156,
+  "ok": true
+ },
+ {
+  "tag": "handle:dialog:center_faces",
+  "at": {
+   "name": "dialog:center_faces",
+   "x": 1141.0,
+   "y": 583.0
+  }
+ },
+ {
+  "tag": "shot",
+  "name": "14939-01-mate-options.png",
+  "ok": true
+ },
+ {
+  "tag": "handle:dialog:Apply",
+  "x": 1047.015625,
+  "y": 616.0,
+  "ok": true
+ },
+ {
+  "tag": "bbox:flush",
+  "got": [
+   [
+    129.99999997341064,
+    39.99999999999999,
+    10.0
+   ],
+   [
+    149.99999997341064,
+    60.0,
+    30.0
+   ]
+  ],
+  "want": [
+   [
+    130,
+    40,
+    10
+   ],
+   [
+    150,
+    60,
+    30
+   ]
+  ],
+  "ok": true
+ },
+ {
+  "tag": "shot",
+  "name": "14939-02-flush-after.png",
+  "ok": true
+ },
+ {
+  "tag": "handle:dialog:cancel",
+  "x": 1150.0,
+  "y": 639.0,
+  "ok": true
+ },
+ {
+  "tag": "bbox:undone",
+  "got": [
+   [
+    130.0,
+    40.0,
+    50.0
+   ],
+   [
+    150.0,
+    60.0,
+    70.0
+   ]
+  ],
+  "want": [
+   [
+    130,
+    40,
+    50
+   ],
+   [
+    150,
+    60,
+    70
+   ]
+  ],
+  "ok": true
+ },
+ {
+  "tag": "world:plate top",
+  "x": 640.0,
+  "y": 366.0602111816406,
+  "ok": true
+ },
+ {
+  "tag": "world:block bottom",
+  "x": 640.0,
+  "y": 358.7816467285156,
+  "ok": true
+ },
+ {
+  "tag": "handle:dialog:center_faces",
+  "x": 1141.0,
+  "y": 583.0,
+  "ok": true
+ },
+ {
+  "tag": "shot",
+  "name": "14939-03-centre-option-on.png",
+  "ok": true
+ },
+ {
+  "tag": "handle:dialog:Apply",
+  "x": 1047.015625,
+  "y": 616.0,
+  "ok": true
+ },
+ {
+  "tag": "bbox:centred",
+  "got": [
+   [
+    40.00000000000001,
+    40.0,
+    10.0
+   ],
+   [
+    60.00000000000001,
+    60.00000000000001,
+    30.0
+   ]
+  ],
+  "want": [
+   [
+    40,
+    40,
+    10
+   ],
+   [
+    60,
+    60,
+    30
+   ]
+  ],
+  "ok": true
+ },
+ {
+  "tag": "shot",
+  "name": "14939-04-centred.png",
+  "ok": true
+ },
+ {
+  "tag": "handle:dialog:cancel",
+  "x": 1150.0,
+  "y": 639.0,
+  "ok": true
+ },
+ {
+  "tag": "world:plate top",
+  "x": 399.5687255859375,
+  "y": 365.99200439453125,
+  "ok": true
+ },
+ {
+  "tag": "world:block top",
+  "x": 500.0,
+  "y": 327.33599853515625,
+  "ok": true
+ },
+ {
+  "tag": "shot",
+  "name": "14939-05-small-window.png",
+  "ok": true
+ },
+ {
+  "tag": "small-window",
+  "before": {
+   "option": {
+    "name": "dialog:center_faces",
+    "x": 861.0,
+    "y": 574.0
+   },
+   "apply": {
+    "name": "dialog:button::Apply",
+    "x": 767.015625,
+    "y": 616.0
+   }
+  },
+  "after": {
+   "option": {
+    "name": "dialog:center_faces",
+    "x": 861.0,
+    "y": 424.0
+   },
+   "apply": {
+    "name": "dialog:button::Apply",
+    "x": 767.015625,
+    "y": 457.0
+   }
+  }
+ },
+ {
+  "tag": "shot",
+  "name": "14939-06-small-window-scrolled.png",
+  "ok": true
+ },
+ {
+  "tag": "handle:dialog:cancel",
+  "x": 870.0,
+  "y": 608.0,
+  "ok": true
+ }
+]
